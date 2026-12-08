@@ -1,0 +1,1 @@
+Simple product placement as needed
